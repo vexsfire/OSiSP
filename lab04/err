@@ -1,0 +1,2 @@
+valgrind: Unknown option: --leak_check=full
+valgrind: Use --help for more information or consult the user manual.

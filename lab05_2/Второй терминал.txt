@@ -1,0 +1,1 @@
+watch -n 0.1 "ps -fL -C lab05"

@@ -1,0 +1,1 @@
+export CHILD_PATH='/home/vexsfire/tar_working_dir/lab02'
